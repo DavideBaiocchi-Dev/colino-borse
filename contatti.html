@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Contatti — Colino Bags</title>
+<meta name="description" content="Contatta Colino Bags per informazioni sulle borse fatte a mano all'uncinetto: disponibilità, consegna e spedizione.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Karla:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=11">
+<noscript><style>.reveal{opacity:1!important;transform:none!important;}</style></noscript>
+</head>
+<body>
+
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<nav>
+  <a class="logo" href="index.html">Colino <em>Bags</em></a>
+  <ul>
+    <li><a href="collezione.html">Collezione</a></li>
+    <li><a href="chi-sono.html">Chi sono</a></li>
+    <li><a href="contatti.html" class="active">Contatti</a></li>
+  </ul>
+</nav>
+
+<div class="page-head">
+  <p class="eyebrow">Scrivimi</p>
+  <h1>Ti è piaciuta una <em>borsa</em>?</h1>
+</div>
+
+<section class="contact-page page-section">
+  <div class="contact-grid">
+
+    <div class="contact-info reveal">
+      <h2>Parliamone</h2>
+      <p>Scrivimi indicando il nome della borsa che ti interessa: ti rispondo con disponibilità, dettagli e modalità di consegna o spedizione.</p>
+      <ul class="contact-facts">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span><strong>Rispondo in giornata</strong><br>di solito entro poche ore</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M3 8l9 5 9-5M12 13v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span><strong>Consegna o spedizione</strong><br>concordiamo insieme il modo più comodo</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-5-4-9-7.5-9-11.5A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 9 3.5C21 13.5 17 17 12 21z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span><strong>Personalizzazioni</strong><br>varianti di colore su richiesta</span>
+        </li>
+      </ul>
+    </div>
+
+    <form class="contact-form reveal" id="contact-form">
+      <label>
+        Il tuo nome
+        <input type="text" name="nome" required autocomplete="name">
+      </label>
+      <label>
+        La tua email
+        <input type="email" name="email" required autocomplete="email">
+      </label>
+      <label>
+        Messaggio
+        <textarea name="messaggio" rows="6" required placeholder="Ciao! Mi interessa la borsa…"></textarea>
+      </label>
+      <button class="btn" type="submit" id="contact-submit">Invia il messaggio</button>
+      <p class="form-status" id="form-status" role="status"></p>
+    </form>
+
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 Colino Bags — Tutti i diritti riservati</span>
+  <span>Pezzi unici, disponibilità limitata</span>
+</footer>
+
+<script src="script.js?v=11"></script>
+</body>
+</html>
